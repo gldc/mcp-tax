@@ -1082,6 +1082,40 @@
     "notice": "Search-indexed pricing still shows legacy Everything AI at a different price. That amount is omitted; current live prices and new-versus-existing limits must not be mixed. No claim that MCP itself consumes AI credits was established."
   },
   {
+    "id": "cloudbrowser-tv",
+    "name": "Cloudbrowser.tv",
+    "category": "Developer tools",
+    "status": "unclear",
+    "access": "A verified Cloudbrowser account and a scoped bearer token or registered OAuth client. Operating a browser requires permission to use a running browser in the workspace.",
+    "cost": "Cloudbrowser publishes browser-hour allowances, concurrency limits and overage for eligible plans. The reviewed public sources do not explicitly state hosted MCP eligibility for each plan or a separate MCP price.",
+    "summary": "Cloudbrowser.tv provides vendor-hosted MCP access to workspace browsers. Published prices describe the underlying browser runtime.",
+    "conditions": [
+      "Official Streamable HTTP endpoint is https://cloudbrowser.tv/mcp.",
+      "Authorization and browser operation scopes are documented separately from runtime allowances.",
+      "Running time adds up across browsers. Multiple connections to the same browser do not multiply the runtime charge."
+    ],
+    "sources": [
+      {
+        "title": "Cloudbrowser MCP setup and scopes",
+        "url": "https://cloudbrowser.tv/docs/mcp",
+        "evidence": "Documents the hosted endpoint, bearer token or registered OAuth credentials, and operation of an authorized running workspace browser."
+      },
+      {
+        "title": "Cloudbrowser plan comparison",
+        "url": "https://cloudbrowser.tv/pricing",
+        "evidence": "Publishes prices, included browser-hours, running browser limits and overage treatment by plan."
+      },
+      {
+        "title": "Cloudbrowser usage and billing guide",
+        "url": "https://cloudbrowser.tv/docs/billing",
+        "evidence": "Defines billed browser runtime, allowance resets and the effect of multiple connections on usage."
+      }
+    ],
+    "checked": "2026-12-15",
+    "delivery": "Vendor-hosted",
+    "notice": "An anonymous browser-list request returned HTTP 401. Authentication requirements do not establish a paid plan gate or an MCP surcharge."
+  },
+  {
     "id": "cloudflare",
     "name": "Cloudflare",
     "category": "Infrastructure",
